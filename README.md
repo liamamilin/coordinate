@@ -28,3 +28,7 @@
 ## 下一步
 
 从核心继续生长，探索依赖与价值需要之后的必要概念，以及个人如何形成自己的评价标准。待体系逐步成熟后，将讨论成果整理为 GitHub Pages 网站。
+
+## 方法论研究（Methodology Research）
+
+- [种子驱动的领域认知工程（SDCE）](research/domain-cognitive-engineering/README.md)：独立研究如何从种子生长、校准并资源化领域认知模型，不替代个人坐标体系本身。
