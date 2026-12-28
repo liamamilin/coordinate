@@ -8,6 +8,12 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 
 [完整工作流与基本原则](methodology.md) · [案例校准协议](case-calibration.md) · [进展与待验证事项](PROGRESS.md)
 
+## 案例研究
+
+- [Agent Harness：初始模型](studies/agent-harness/M0.md) · [校准](studies/agent-harness/M1-calibration.md) · [预留验证](studies/agent-harness/holdout-validation.md)
+- [数据库事务：初始模型](studies/database-transactions/M0.md) · [校准](studies/database-transactions/M1-calibration.md) · [预留验证](studies/database-transactions/holdout-validation.md) · [可复现实验](studies/database-transactions/sqlite_concurrency.py)
+- [跨领域初步反馈](studies/cross-domain-findings.md)
+
 ## 独立技能
 
 - [认知种子生长（Seed Domain Growth）](https://github.com/liamamilin/skills/tree/main/skills/seed-domain-growth)
