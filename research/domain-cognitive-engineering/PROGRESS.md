@@ -5,9 +5,15 @@
 - [x] 认知种子生长 Skill：已在 skills 仓库发布
 - [x] 案例校准 Skill：已在 skills 仓库发布
 - [x] 建立独立的 SDCE 方法论研究目录
-- [ ] 选择至少两个领域（建议 Agent Harness 与非 AI 领域）建立 M0，固定预期，选择真实、有来源的案例和独立验证集
-- [ ] 实际运行校准并记录 M0→M1 差异与验证结果；将可迁移问题反馈到生长先验和校准协议
+- [x] 选择 Agent Harness 与数据库事务建立 M0，固定预期，选取有来源的校准及留出案例
+- [x] 两领域初步校准与预留案例文档检验、SQLite 本地对照实验；记录 M0→M1 差异及跨领域候选反馈（未证实广泛泛化）
 - [ ] 建立资源映射方法、输出结构与独立 Skill
 - [ ] 整合工作流与质量门槛，整理便于查阅的网页或文档导航
 
 当前技能通过格式检查，示例为说明性案例；尚未完成实证验证，不能将其当作已确认的跨领域规律。后续先从真实案例开始，不重复写入既有成果。
+
+## 2026-12-28 · 第一轮实证研究
+- [Agent Harness](studies/agent-harness/M0.md)：[校准](studies/agent-harness/M1-calibration.md)、[留出验证](studies/agent-harness/holdout-validation.md)。3 项直接支持、1 项部分支持；跨进程故障恢复仍未知。
+- [数据库事务](studies/database-transactions/M0.md)：[校准](studies/database-transactions/M1-calibration.md)、[留出验证](studies/database-transactions/holdout-validation.md)、[实验脚本](studies/database-transactions/sqlite_concurrency.py)。SQLite 3.55.0 实验断言通过，PostgreSQL 17 官方资料支持三个预定判据。
+- [初步元认知反馈](studies/cross-domain-findings.md)：职责/机制/承担主体分离、多对多关系、语义范围、命题级证据与条件停止。
+- 下一轮：建立非软件领域的第三组案例或其他对照检验，并推进资源映射方法与 Skill。保留不确定性：本轮尚未测试真实 Agent 任务、实际 PostgreSQL 运行或断电恢复，不能宣称普遍有效或优于目录式方法。
