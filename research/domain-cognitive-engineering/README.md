@@ -16,6 +16,9 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 
 - [两领域资源映射试点](studies/resource-mapping-pilot.md)
 
+- [实体库存补货：初始模型](studies/physical-inventory/M0.md) · [校准](studies/physical-inventory/M1-calibration.md) · [预留验证](studies/physical-inventory/holdout-validation.md) · [资源映射](studies/physical-inventory/resource-mapping-pilot.md)
+- [第三领域迁移反馈](studies/transfer-feedback-round2.md) · [目录法公平对照协议（待执行）](studies/comparison-protocol.md)
+
 ## 独立技能
 
 - [认知种子生长（Seed Domain Growth）](https://github.com/liamamilin/skills/tree/main/skills/seed-domain-growth)
