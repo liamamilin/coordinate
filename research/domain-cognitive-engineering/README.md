@@ -6,6 +6,8 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 
 ## 开始使用
 
+[对照实验执行工具](tools/comparison-README.md)（待实际运行）
+
 [端到端工作流与质量门槛](workflow.md) · [资源映射验收检查器（含可复核示例）](tools/README.md)
 
 ## 方法论
