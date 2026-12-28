@@ -1,0 +1,199 @@
+{
+  "schema_version": "0.1",
+  "model_ref": "../studies/database-transactions/M1-calibration.md (commit b8232f94d996cb3c9b826c5f0297d5db9f870ce6)",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "experiment",
+      "source": "../studies/database-transactions/M1-calibration.md#实验同一应用意图改变实现模式",
+      "scope": "SQLite 3.55.0; temporary file; two connections; timeout=0; DELETE/WAL, read transaction and rollback; no crash or production load.",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "E2",
+      "kind": "document",
+      "source": "https://www.sqlite.org/wal.html",
+      "scope": "SQLite WAL mechanism; does not alone establish local deployment or crash-test result.",
+      "date": "2026-12-28"
+    }
+  ],
+  "slots": [
+    {
+      "id": "S1",
+      "node": "D1",
+      "requirement": "主动事务回滚",
+      "acceptance": "更新后执行 ROLLBACK；读者 SUM 保持提交值32。"
+    },
+    {
+      "id": "S2",
+      "node": "D3a/D3b",
+      "requirement": "读者保持快照且写者可提交",
+      "acceptance": "旧读事务 SUM=30；写者 COMMIT 成功；新读事务 SUM=32。"
+    },
+    {
+      "id": "S3",
+      "node": "D4",
+      "requirement": "生产故障持久性目标",
+      "acceptance": "先确定故障模型及持久性配置，再测故障恢复是否满足目标；尚未完成。"
+    },
+    {
+      "id": "S4",
+      "node": "D5",
+      "requirement": "生产错误处理",
+      "acceptance": "用明确的冲突、重试上限、回滚与副作用策略进行验收；尚未完成。"
+    }
+  ],
+  "resources": [
+    {
+      "id": "R1",
+      "mechanism": "SQLite WAL + 事务操作（两连接试验设置）"
+    },
+    {
+      "id": "R2",
+      "mechanism": "SQLite DELETE + 事务操作（备选）"
+    },
+    {
+      "id": "R3",
+      "mechanism": "应用错误处理策略（未实现）"
+    },
+    {
+      "id": "R4",
+      "mechanism": "同步配置及故障恢复机制（未确认）"
+    }
+  ],
+  "mappings": [
+    {
+      "slot": "S1",
+      "resource": "R1",
+      "status": "tested",
+      "conditions": "前轮实验的 WAL 模式、SQL 与连接设置",
+      "scope": "主动回滚；不含崩溃回滚",
+      "evidence": [
+        "E1"
+      ]
+    },
+    {
+      "slot": "S2",
+      "resource": "R1",
+      "status": "tested",
+      "conditions": "前轮实验的 WAL 模式、两连接与无等待设置",
+      "scope": "单次读写并发及快照；非吞吐测试",
+      "evidence": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "slot": "S2",
+      "resource": "R2",
+      "status": "excluded",
+      "conditions": "要求读事务持续期间写者提交",
+      "scope": "DELETE 模式实验返回 SQLITE_BUSY",
+      "evidence": [
+        "E1"
+      ]
+    },
+    {
+      "slot": "S3",
+      "resource": "R4",
+      "status": "unknown",
+      "conditions": "须先明确故障模型与配置",
+      "scope": "未做断电/崩溃持久性验证",
+      "evidence": []
+    },
+    {
+      "slot": "S4",
+      "resource": "R3",
+      "status": "unknown",
+      "conditions": "须实现与测试",
+      "scope": "只有特定忙事件观察；非完整错误策略",
+      "evidence": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "lab-demo",
+      "intent": "复现实验所限定的双连接读取、提交及主动回滚",
+      "limits": "SQLite 3.55.0、临时文件、timeout=0、单次受控实验；不表示生产就绪",
+      "required_slots": [
+        "S1",
+        "S2"
+      ],
+      "selected_resources": [
+        "R1"
+      ],
+      "compatibility": {
+        "status": "tested",
+        "scope": "R1 在实验同一配置中运行",
+        "evidence": [
+          "E1"
+        ]
+      },
+      "acceptance": [
+        {
+          "slot": "S1",
+          "status": "passed",
+          "scope": "前轮主动回滚断言",
+          "evidence": [
+            "E1"
+          ]
+        },
+        {
+          "slot": "S2",
+          "status": "passed",
+          "scope": "前轮 WAL 双连接断言",
+          "evidence": [
+            "E1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production-candidate",
+      "intent": "探索生产环境中可读取且具备故障持久性和明确错误处理的单机事务方案",
+      "limits": "没有实际生产部署、故障模型明确化或完整重试测试",
+      "required_slots": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "selected_resources": [
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "compatibility": {
+        "status": "unknown",
+        "scope": "R3/R4 未实现或验证",
+        "evidence": []
+      },
+      "acceptance": [
+        {
+          "slot": "S1",
+          "status": "pending",
+          "scope": "生产配置未验收",
+          "evidence": []
+        },
+        {
+          "slot": "S2",
+          "status": "pending",
+          "scope": "生产负载未验收",
+          "evidence": []
+        },
+        {
+          "slot": "S3",
+          "status": "pending",
+          "scope": "故障模型未固定",
+          "evidence": []
+        },
+        {
+          "slot": "S4",
+          "status": "pending",
+          "scope": "完整错误处理未验收",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}
