@@ -7,7 +7,7 @@
 - [x] 建立独立的 SDCE 方法论研究目录
 - [x] 选择 Agent Harness 与数据库事务建立 M0，固定预期，选取有来源的校准及留出案例
 - [x] 两领域初步校准与预留案例文档检验、SQLite 本地对照实验；记录 M0→M1 差异及跨领域候选反馈（未证实广泛泛化）
-- [ ] 建立资源映射方法、输出结构与独立 Skill
+- [x] 建立资源映射方法、输出结构与独立 Skill（V0.1）
 - [ ] 整合工作流与质量门槛，整理便于查阅的网页或文档导航
 
 当前技能通过格式检查，示例为说明性案例；尚未完成实证验证，不能将其当作已确认的跨领域规律。后续先从真实案例开始，不重复写入既有成果。
@@ -17,3 +17,8 @@
 - [数据库事务](studies/database-transactions/M0.md)：[校准](studies/database-transactions/M1-calibration.md)、[留出验证](studies/database-transactions/holdout-validation.md)、[实验脚本](studies/database-transactions/sqlite_concurrency.py)。SQLite 3.55.0 实验断言通过，PostgreSQL 17 官方资料支持三个预定判据。
 - [初步元认知反馈](studies/cross-domain-findings.md)：职责/机制/承担主体分离、多对多关系、语义范围、命题级证据与条件停止。
 - 下一轮：建立非软件领域的第三组案例或其他对照检验，并推进资源映射方法与 Skill。保留不确定性：本轮尚未测试真实 Agent 任务、实际 PostgreSQL 运行或断电恢复，不能宣称普遍有效或优于目录式方法。
+
+## 2026-12-28 · 资源映射增量
+- 新增 [资源映射协议](resource-mapping.md)、[两领域试点](studies/resource-mapping-pilot.md) 和 [独立 Skill](https://github.com/liamamilin/skills/tree/main/skills/domain-resource-mapping)。
+- 引入需求槽位、逐边证据、硬约束过滤、组合兼容性及验收任务；复用既有证据，未新增运行实验或核查价格。
+- 下一轮优先非软件领域第三组案例及目录式对照，随后整合质量门槛。尚未验证资源映射的实际效率或生产可行性。
