@@ -4,6 +4,10 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 
 这是 Coordinate 中关于认知构建方法的独立研究模块，不替代主项目「个人坐标体系」的价值判断研究。它研究如何把人的意图转化为能够理解、验证、选择方案和支持实践的领域认知模型。
 
+## 开始使用
+
+[端到端工作流与质量门槛](workflow.md) · [资源映射验收检查器（含可复核示例）](tools/README.md)
+
 ## 方法论
 
 [完整工作流与基本原则](methodology.md) · [案例校准协议](case-calibration.md) · [资源映射协议](resource-mapping.md) · [进展与待验证事项](PROGRESS.md)
@@ -26,4 +30,4 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 
 - [领域资源映射（Domain Resource Mapping）](https://github.com/liamamilin/skills/tree/main/skills/domain-resource-mapping)
 
-当前是可迭代的初始范式，不宣称已通过跨领域泛化检验。
+当前为 V0.1 初始阶段交付：三个领域已完成有限的案例校准和留出文档检验，SQLite 有受控运行实验。工作流可作为实践候选方法使用，但尚未完成独立对照和广泛泛化证明。详见 [进展](PROGRESS.md)。
