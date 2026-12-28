@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Coordinate：从一个核心生长出个人与世界的认知地图。">
+<title>Coordinate · 个人与世界坐标体系</title>
+<link rel="stylesheet" href="assets/coordinate.css">
+<script defer src="assets/model.js"></script>
+<script defer src="assets/coordinate.js"></script>
+</head>
+<body>
+<a class="skip" href="#map">跳到认知地图</a>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Coordinate 首页"><span class="mark" aria-hidden="true"></span><span>Coordinate</span></a>
+  <nav aria-label="主要导航"><a href="#map">认知地图</a><a href="#cases">案例</a><a href="#method">构建方法</a></nav>
+  <a class="repo-link" href="https://github.com/liamamilin/coordinate">GitHub ↗</a>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow">个人与世界坐标体系 <span aria-hidden="true">·</span> v0.1 探索版</div>
+  <h1>理解自己。<br>理解<span>世界。</span></h1>
+  <p>从生命主体与现实的关系出发，理解自身真正的依赖与价值，认识世界的运行机制，并在其中找到可行的行动方向。</p>
+  <a class="primary" href="#map">探索认知地图 <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="origin-visual" aria-label="个人坐标与世界坐标共享一个核心，并在现实行动中结合">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="origin-core"><span>Core</span><strong>延续自身<br>改善处境</strong></div>
+    <div class="satellite satellite-personal"><span>Personal</span><strong>个人坐标</strong></div>
+    <div class="satellite satellite-world"><span>World</span><strong>世界坐标</strong></div>
+    <div class="orbit-caption">在现实中定位 · 行动 · 校准</div>
+  </div>
+</section>
+<section id="map" class="map-section" aria-labelledby="map-title">
+  <div class="section-heading"><div><h2 id="map-title">认知地图</h2><p>沿生成关系探索概念。点击节点，查看它为什么出现、现实含义和应用问题。</p></div><div class="legend"><span><i class="dot agreed"></i> 当前共识</span><span><i class="dot proposed"></i> 待校准推论</span></div></div>
+  <div class="workspace">
+    <div class="map-column">
+      <div class="map-tools"><label for="search" class="sr-only">搜索概念</label><div class="search-box"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="搜索概念、英文术语或问题" autocomplete="off"></div><button type="button" id="reset-map" class="quiet">恢复全图</button></div>
+      <div id="search-results" role="status" class="search-results" hidden></div>
+      <div id="tree" class="map-tree" aria-label="认知生长树"></div>
+      <div class="map-note">连线表示理解上的生长关系，不表示必然因果或历史演进顺序。跨分支关联见节点详情。</div>
+    </div>
+    <aside id="inspector" class="inspector" aria-label="概念详情"><div id="detail"></div></aside>
+  </div>
+  <noscript><p>浏览完整认知地图需要启用 JavaScript。也可以直接阅读 <a href="https://github.com/liamamilin/coordinate/blob/main/README.md">项目文档</a>。</p></noscript>
+</section>
+<section id="cases" class="cases-section" aria-labelledby="cases-title">
+  <div class="section-heading"><div><h2 id="cases-title">在现实中定位</h2><p>把个人判断与世界约束放到同一个问题里。下方案例用于说明方法，并非独立的实证校准。</p></div></div>
+  <div id="case-tabs" class="case-tabs" role="tablist" aria-label="案例"></div>
+  <div id="case-panel" class="case-panel" role="tabpanel" tabindex="0"></div>
+</section>
+<section id="method" class="method-section" aria-labelledby="method-title">
+  <div class="section-heading"><div><h2 id="method-title">从种子生长，而不是堆砌分类</h2><p>这个项目不是历史学教材或试图覆盖所有社会理论的百科全书，而是一套可使用、可修订的认知框架。</p></div></div>
+  <div class="method-flow">
+    <article><span class="step">01</span><h3>核心起点</h3><p>从维系、延续自身并改善处境开始；将外界评价暂时放在一边。</p></article>
+    <article><span class="step">02</span><h3>真实问题</h3><p>发现依赖、目标、约束与关系。每个新概念都要回答为什么需要它。</p></article>
+    <article><span class="step">03</span><h3>理解机制</h3><p>识别现实参与者、输入、行动、资源、规则、结果和替代路径。</p></article>
+    <article><span class="step">04</span><h3>实践校准</h3><p>用实际案例和反例修正模型，直到足以帮助理解、定位与选择。</p></article>
+  </div>
+  <div class="method-bottom"><div><h3>当前边界</h3><p>初版的个人坐标与世界坐标共享核心，但各自的完整边界、概念定义与交叉关系仍待讨论。不要把描述性模型当成普遍价值标准，也不要把制度示意当成具体法律建议。</p></div><div><h3>独立方法论研究</h3><p>种子驱动领域认知工程（SDCE）探索如何构建、校准和应用领域认知模型，与 Coordinate 的实际内容分开维护。</p><a href="https://github.com/liamamilin/coordinate/tree/main/research/domain-cognitive-engineering">阅读 SDCE 研究 ↗</a></div></div>
+</section>
+</main>
+<footer><span>Coordinate · v0.1 · 2026-12-29</span><a href="https://github.com/liamamilin/coordinate/blob/main/README.md">项目说明</a><a href="https://github.com/liamamilin/coordinate/issues">反馈与讨论 ↗</a></footer>
+</body>
+</html>
