@@ -6,7 +6,7 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 
 ## 方法论
 
-[完整工作流与基本原则](methodology.md) · [案例校准协议](case-calibration.md) · [进展与待验证事项](PROGRESS.md)
+[完整工作流与基本原则](methodology.md) · [案例校准协议](case-calibration.md) · [资源映射协议](resource-mapping.md) · [进展与待验证事项](PROGRESS.md)
 
 ## 案例研究
 
@@ -14,9 +14,13 @@ Seed-Driven Domain Cognitive Engineering (SDCE), V0.1
 - [数据库事务：初始模型](studies/database-transactions/M0.md) · [校准](studies/database-transactions/M1-calibration.md) · [预留验证](studies/database-transactions/holdout-validation.md) · [可复现实验](studies/database-transactions/sqlite_concurrency.py)
 - [跨领域初步反馈](studies/cross-domain-findings.md)
 
+- [两领域资源映射试点](studies/resource-mapping-pilot.md)
+
 ## 独立技能
 
 - [认知种子生长（Seed Domain Growth）](https://github.com/liamamilin/skills/tree/main/skills/seed-domain-growth)
 - [领域案例校准（Domain Case Calibration）](https://github.com/liamamilin/skills/tree/main/skills/domain-case-calibration)
+
+- [领域资源映射（Domain Resource Mapping）](https://github.com/liamamilin/skills/tree/main/skills/domain-resource-mapping)
 
 当前是可迭代的初始范式，不宣称已通过跨领域泛化检验。
