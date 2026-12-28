@@ -22,3 +22,10 @@
 - 新增 [资源映射协议](resource-mapping.md)、[两领域试点](studies/resource-mapping-pilot.md) 和 [独立 Skill](https://github.com/liamamilin/skills/tree/main/skills/domain-resource-mapping)。
 - 引入需求槽位、逐边证据、硬约束过滤、组合兼容性及验收任务；复用既有证据，未新增运行实验或核查价格。
 - 下一轮优先非软件领域第三组案例及目录式对照，随后整合质量门槛。尚未验证资源映射的实际效率或生产可行性。
+
+## 2026-12-28 · 非软件领域迁移及比较协议
+- [x] 冻结实体库存补货 [M0](studies/physical-inventory/M0.md)，用 Toyota、University Hospitals Sussex 官方资料进行 [M1 校准](studies/physical-inventory/M1-calibration.md)，固定 M1 后读取 DLA 一般工业用品历史流程的 [预留验证](studies/physical-inventory/holdout-validation.md)：三项直接支持，一项部分支持；没有现场实验及实际绩效验证。
+- [x] [非软件资源映射试点](studies/physical-inventory/resource-mapping-pilot.md)：普通办公用品候选组合、约束、可观察验收；未实际部署。
+- [x] [第三领域元认知反馈](studies/transfer-feedback-round2.md)：职责/实现分离获得额外案例支持，新增候选规则“现实状态、表征信号、实际行动、观察结果不能相互替代”。
+- [x] [公平对照协议](studies/comparison-protocol.md)：固定任务、证据包、强基线、评分尺度、留出案例；尚未执行比较，不能宣称 SDCE 优于目录整理。
+- 下一轮：整合端到端工作流、质量门槛和文档导航；如果可独立运行对照任务，则按协议实施，否则明确记录缺失条件。原有个人坐标体系未修改。
