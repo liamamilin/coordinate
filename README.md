@@ -4,7 +4,7 @@
 
 项目处于探索阶段，内容是持续校准的认知模型，不宣称已经构成普遍适用的完整理论。
 
-**核心种子与五类行动（2026-12-31）**：[KERNEL.md](KERNEL.md) · **v0.1 认知地图**：[MODEL.md](MODEL.md) · [GitHub Pages 网站入口](https://liamamilin.github.io/coordinate/)。
+**核心种子与五类行动（2026-12-31）**：[KERNEL.md](KERNEL.md) · **第一轮压力测试**：[VALIDATION.md](VALIDATION.md) · **v0.1 认知地图**：[MODEL.md](MODEL.md) · [GitHub Pages 网站入口](https://liamamilin.github.io/coordinate/)。
 
 ## 核心方向
 
